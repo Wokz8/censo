@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Obligatorio Mayo 2023 "censo"</title>
+  <link rel="stylesheet" href="CSS/estilos.css" />
+</head>
+
+<body>
+
+  <!-- ACA EMPIEZA EL CONTENEDOR DE LA PAGINA -->
+
+  <div id="contenedor">
+
+    <!-- EMPIEZA CABEZAL -->
+
+    <div id="cabezal" class="clearfix">
+      <img id="logo" src="img/logo.jpg" alt="logo" />
+      <ul id="navPrincipal"> 
+        <li>
+          <a class="btnNavegacion" data-pagina="menuPrincipal">Menu</a>
+        </li>
+      </ul>
+      <div id="aux">
+        <a id="btnVolver">volver</a>  <a id="btnVolver2">volver</a>  <a id="btnLogout">Cerrar sesion</a>
+      </div>
+      <!-- FIN AUX -->
+    </div>
+    <!-- FIN CABEZAL -->
+
+    <!-- * ACA COMEINDA EL CONTENIDO DE PAGINA-->
+    <div id="contenido">
+
+      <!--seccion de creado de perfil-->
+      <div class="seccion" id="crearPerfil">
+        <label>Crear perfil</label>
+        <br />
+        <br />
+        <label for="txtNombreRegistrarse">Nombre:</label>
+        <input type="text" id="txtNombreRegistrarse" class="inputRegistrar" placeholder="ingrese un nombre" />
+        <br />
+        <br />
+        <label for="txtNombreDeUsuarioDeRegistrarse">Nombre de usuario:</label>
+        <input type="text" id="txtNombreDeUsuarioDeRegistrarse" class="inputRegistrar" placeholder="ingrese un nombre de usuario" />
+        <br />
+        <br />
+        <p>
+          Ingrese una contraseña:
+          <br />
+        </p>
+        <ul>
+          <li>Minimo 5 caracteres</li>
+          <li>Al menos una mayuscula</li>
+          <li>Al menos una minuscula</li>
+          <li>Al menos un numero</li>
+        </ul>
+        <label for="txtContraseñaRegistrarse">Contraseña:</label>
+        <input type="password" class="inputRegistrar" placeholder="ingrese una contraseña" id="txtContraseñaRegistrarse" />
+        <br />
+        <input type="button" id="btnCrearUsario" value="Crear usuario" />
+        <br>
+        <p id="pResultado"></p>
+        <p id="pErrorVaciosRegistrar"></p>
+        <p id="pErrorRegistrarse" style="color: red"></p>
+        <br />
+      </div>
+      <!-- FIN registrarse-->
+
+      <!-- seccion inicio -->
+      <div class="seccion" id="inicio">
+        <!-- Imagen en la parte derecha -->
+        <img src="img/censista_2022.jpg" alt="imgcensista" style="margin-left: 0%;" sizes="150" width="300" lang="120"/>
+        <br>
+        <label ><h3>¡Bienveindo al censo 2023!</h3></label>
+        <br />
+        <h3>si sos un censista por favor apretá aquí para iniciar sesión</h3>
+        <input type="button" id="btnViajarAIniciarSesion" value="iniciar Sesión" />
+        <br />
+        <h3>si sos censista y no tenés un perfil, créalo acá</h3>
+        <input type="button" id="btnViajarACrearPerfil" value="crear perfil" />
+        <br />
+        <h3>Si querés hacer la encuesta para completar tu censo, por favor apretá aquí</h3>
+        <input type="button" id="btnViajarAEncuesta" value="Iniciar encuesta" />
+
+      </div>
+      <!-- FIN inicio -->
+
+      <!-- seccion Menu principal-->
+      <div class="seccion" id="menuPrincipal">
+          <h3 id="MenuLogMenuPrincipal"></h3>
+          <br>
+          <label>Que quieres hacer?</label>
+          <ul>
+              <li>
+                <input type="button" id="btnMenuPrincipalViajarAEncuesta" value="Censar persona">
+              </li>
+              <li>
+                <input type="button" id="viajarABuscarPersonas" value="buscar personas">
+              </li>
+          </ul>
+      </div>
+      <!--Fin menu principal-->
+
+      <!-- seccion inicio sesion-->
+      <div class="seccion" id="inicioDeSesion">
+        <label>Iniciar Sesion</label>
+        <br />
+        <br />
+        <label for="txtNombreDeUsuarioDeInicioSesion">Nombre de usario :</label>
+        <input type="text" class="inputInicioSesion" id="txtNombreDeUsuarioDeInicioSesion" />
+        <br />
+        <br />
+        <label for="txtContraseñaDeInicioSesion">Contraseña:</label>
+        <input type="password" class="inputInicioSesion" id="txtContraseñaDeInicioSesion" />
+        <br />
+        <input type="button" id="btnIniciarSesion" value="Iniciar Sesion" />
+        <p id="pErrorIniciarSesion"></p>
+        <p id="pErrorVaciosIniciarSesion"></p>
+        <br />
+      </div>
+      <!-- fin iniciar sesion-->
+    
+      <!-- seccion encuesta del censo-->
+      <div class="seccion" id="encuestaCenso">
+        <br />
+        <label>Bienvenido a la encuesta censo 2023:</label>
+        <p>Porfavor rellene los campos</p>
+        <br />
+        <br />
+        <br />
+        <label for="txtNombreCenso">Nombre: </label>
+        <input type="text" class="inputCenso" id="txtNombreCenso" />
+        <br />
+        <br />
+        <label for="txtApellidoCenso">Apellido: </label>
+        <input type="text" class="inputCenso" id="txtApellidoCenso" />
+        <br />
+        <br />
+        <label for="txtEdadCenso">Edad: </label>
+        <input type="number" class="inputCenso" id="txtEdadCenso" />
+        <br />
+        <br />
+        <label for="txtCICenso">Cedula: </label>
+        <input type="text" class="inputCenso" id="txtCICenso" />
+        <br />
+        <br />
+        <label>Departamento de Residencia</label>
+        <br>
+        <select class="selectCenso" id="txtSelectDepartamentoPersonaCenso">
+        </select>
+        <br>
+        <label>ocupacion</label>
+        <br>
+        <select class="selectCenso" id="txtOcupacionPersonaCenso">
+        </select>
+        <br />
+        <br>
+        <input type="button" id="btnIngresarCenso" value="censar" />
+        <p id="pErrorVacioCenso"></p>
+        <p id="pErrorVaciosSelectCenso"></p>
+        <p id="pErrorEdad"></p>
+        <p id="pCensoValido"></p>
+        </div>
+        <!--este div solo lo va a ver si hay un usuario logueado-->
+        <div class="seccion" id="DivSoloCensista">
+          <input type="button" value="validar censo" id="btnValidarCenso" />
+          <br>
+          <input type="button" id="btnReasignarPersona" value="reasignar Persona">
+        </div>
+      <!-- Fin encuesta censo-->
+
+      <!-- seccion buscador de personas / censos -->
+      <div class="seccion" id="menuBuscadorPersonas">
+        <label for="txtCedulaBuscar">Ingrese cedula para buscar</label>
+        <br>
+        <input type="text" class="imputBuscadorCedula" id="txtCedulaBuscar" placeholder="ingrese una cedula" />
+        <input type="button" id="btnBuscarPersona" value="buscar" />
+        <p id="pErrorBuscarPersonas"></p>
+        <br>
+      </div>
+      <!-- fin buscador personas-->
+
+      <!-- seccion reasignar personas-->
+      <div class="seccion" id="reasignarPersonas">
+        <br />
+        <label>*** Reasignar perasonas ***</label>
+        <br />
+        <br />
+        <label for="txtCensistasDisponibles">Censistas disponbles para la reasignacion</label>
+        <select id="txtSelectCensistasDispoinbles">
+        <br />
+        <br />
+        <br />
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Apellido</th>
+              <th>Cedula</th>
+              <th>Estado</th>
+            </tr>
+          </thead>
+          <tbody id="tblPersonasPreCensadas">
+          </tbody>
+        </table>
+        <br />
+        <label>Personas asignadas</label>
+        <input type="button" id="btnAsignarPersona" value="asignar" />
+        <br />
+      </div>
+      <!-- fin reasignar personas-->
+
+      <!--inicio estadisticas totales-->
+      <br />
+      <div class="seccion" id="estadisticasTotales">
+        <label>*** Estadisticas totales ***</label>
+        <br />
+        <br />
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Total ingresados</th>
+              <th>Censados en relacion del total ingresados</th>
+              <th>En espera</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>10</td>
+              <td>42%</td>
+              <th>3</th>
+            </tr>
+          </tbody>
+        </table>
+        <br />
+        <br />
+        <label>*** Estadisticas departamentales ***</label>
+        <br />
+        <br />
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Censados totales</th>
+              <th>Montevideo</th>
+              <th>Artigas</th>
+              <th>Durazno</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>7</td>
+              <td>4</td>
+              <td>1</td>
+              <th>2</th>
+            </tr>
+          </tbody>
+        </table>
+        <br />
+        <br />
+      </div>
+      <!-- fin estadisticas totales-->
+
+      <div class="seccion" id=estadisticas>
+        <label>formulario completo</label>
+        <br />
+        <br />
+        <label>Maria Gimenez En espera</label>
+        <input type="button" value="editar formulario" />
+        <br />
+        <br />
+        <hr />
+        <br />
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Departamentos</th>
+              <th>Estudian</th>
+              <th>No trabajan</th>
+              <th>Dependientes o no independientes</th>
+              <th>Porcentaje del total de censados</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Montevideo</td>
+              <td>20</td>
+              <td>15</td>
+              <td>10</td>
+              <td>90%</td>
+            </tr>
+            <tr>
+              <td>Artigas</td>
+              <td>12</td>
+              <td>45</td>
+              <td>32</td>
+              <td>70%</td>
+            </tr>
+            <tr>
+              <td>Durazno</td>
+              <td>5</td>
+              <td>50</td>
+              <td>43</td>
+              <td>90%</td>
+            </tr>
+            <tr>
+              <td>Maldonado</td>
+              <td>32</td>
+              <td>42</td>
+              <td>10</td>
+              <td>60%</td>
+            </tr>
+      </div>
+      </tbody>
+      </table>
+    </div>
+  </div>
+  <!--Fin contenido de la pagina-->
+
+  <div id="pie"></div>
+
+</div>
+<!--Fin contenedor de la pagina-->
+
+  <script src="JS/clase.js"></script>
+  <script src="JS/Sistema.js"></script>
+  <script src="JS/codigo.js"></script>
+
+</body>
+
+</html>
